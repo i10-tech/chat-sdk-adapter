@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": ".",
+    "types": ["node"],
+    "paths": { "@i10/chat-sdk-adapter": ["./src/index.ts"] }
+  },
+  "include": ["src", "examples/*/server.ts"],
+  "exclude": ["node_modules", "dist"]
+}
