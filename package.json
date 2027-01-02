@@ -64,7 +64,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remark": "15.0.1",
-    "svix": "1.99.1",
+    "svix": "2.12.0",
     "tsx": "4.23.12",
     "typescript": "5.9.3",
     "ultracite": "7.2.4",
